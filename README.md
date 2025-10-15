@@ -1,8 +1,8 @@
-# 🧠 Operating System Simulator
+# Operating System Simulator
 
-## 📘 Overview
+## Overview
 
-This project implements a simplified **Operating System Simulator** written in **C**, designed as part of the University of Nottingham’s *Operating Systems and Concurrency (COMP2007)* coursework.
+This project implements a simplified **Operating System Simulator** written in **C**.
 
 The simulator mimics a basic operating system kernel — managing processes, handling I/O events, and simulating CPU scheduling — using **POSIX threads**, **mutexes**, and **semaphores** to model concurrent execution.
 
@@ -15,7 +15,7 @@ Key design principles include:
 
 ---
 
-## ⚙️ Features
+## Features
 
 * **Preemptive Round-Robin Scheduler** – Simulates concurrent process management across multiple CPUs
 * **Thread Management** – Spawns and synchronizes threads to simulate CPU cores
@@ -28,7 +28,7 @@ Key design principles include:
 
 ---
 
-## 🧩 System Components
+## System Components
 
 | Component        | Description                                                                                   |
 | ---------------- | --------------------------------------------------------------------------------------------- |
@@ -41,7 +41,7 @@ Key design principles include:
 
 ---
 
-## 🧪 Testing
+## Testing
 
 Unit tests are included for each major component and can be run using the provided **Makefile** targets:
 
@@ -57,11 +57,11 @@ Each test suite uses **assertions** to verify correctness and thread safety.
 
 ---
 
-## 🚀 Installation & Running
+## Installation & Running
 
 ### Prerequisites
 
-* Linux environment (recommended: School Linux servers)
+* Linux environment
 * GCC compiler
 * POSIX Threads library
 
@@ -87,7 +87,7 @@ make clean
 
 ---
 
-## 🧰 Implementation Details
+## Implementation Details
 
 * **Language:** C (C99)
 * **Concurrency:** POSIX Threads (`pthread`), mutexes, and semaphores
